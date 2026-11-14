@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-in_design-A21313?style=flat-square" alt="Status: in design">
+  <img src="https://img.shields.io/badge/status-planning-A21313?style=flat-square" alt="Status: planning">
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
   <img src="https://img.shields.io/badge/Laravel_13-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel 13">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
@@ -42,7 +42,7 @@ It is planned as a **B2B SaaS**: each studio signs up as its own business, with 
 |---|---|
 | 1 · [Need analysis & proposal](https://github.com/PI-InesFuentes/2do-Fase1-Necesidad-y-propuesta-proyecto) | ✅ Done |
 | 2 · [Design & feasibility](https://github.com/PI-InesFuentes/2do-Fase2-Diseno-y-viabilidad-proyecto) | ✅ Done |
-| 3 · Data model, API routes and UI design | ⏳ Next |
+| 3 · [Execution planning](https://github.com/PI-InesFuentes/2do-Fase3-Planificacion-de-la-ejecucion) | 🚧 In progress |
 | 4 · Backend & persistence | ⬜ |
 | 5 · Frontend | ⬜ |
 | 6 · Integration & testing | ⬜ |
