@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-phase_4_of_8_·_prototyping-A21313?style=flat-square" alt="Status: phase 4 of 8, prototyping">
+  <img src="https://img.shields.io/badge/status-phase_5_of_8_·_interface_%26_client-A21313?style=flat-square" alt="Status: phase 5 of 8, interface and client">
   <img src="https://img.shields.io/badge/React-6B0F14?style=flat-square&logo=react&logoColor=F5F5F5" alt="React">
   <img src="https://img.shields.io/badge/Vite-6B0F14?style=flat-square&logo=vite&logoColor=F5F5F5" alt="Vite">
   <img src="https://img.shields.io/badge/Node.js-6B0F14?style=flat-square&logo=nodedotjs&logoColor=F5F5F5" alt="Node.js">
@@ -29,15 +29,13 @@ It is planned as a **B2B SaaS**: each studio signs up as its own business, with 
 
 ### 🎨 Visual identity
 
-**Greys with a red thread.** A calm grey base lets the studios' own work stand out, and one red, *Rojo Nudo*, runs through the interface like a thread. The logotype is drawn as a single line that loops into a knot, and the graphic resources come from the crafts themselves: a loose thread that crosses the layout, cross-stitch for icons, sewn labels and lace.
+**Greys with a red thread.** A calm grey base lets each studio's own work stand out, and a single red, *Rojo Nudo*, runs through the interface like a thread. The logotype is drawn as one continuous line that loops into a knot, the knot that gives the project its name.
 
-<p align="center">
-  <img src="./nudo-palette.svg" alt="Nudo palette: Humo #F5F5F5, Niebla #EDEDED, Plata #C9C9C9, Pizarra #5E5E5E, Carbón #1F1F1F, Rojo vivo #D42A24, Rojo Nudo #A21313, Granate #6B0F14 and Granate noche #3D0A0C" width="100%">
-</p>
+- **Typography:** **MuseoModerno**, a rounded geometric typeface, for titles, text and interface. **Tropical Morline Alt** is kept for one or two accent words, never whole headlines.
+- **Graphic resources taken from the crafts themselves:** a loose 2 px thread that crosses the layout and ties a loop, cross-stitch for icons and borders, sewn labels and lace over images.
+- **Interface:** buttons, labels, alerts, forms and workshop cards with their states, designed before writing any code.
 
-- **Typography:** **MuseoModerno** for titles, text and interface, and **Tropical Morline Alt** only for one or two accent words.
-- **Accessibility:** text pairs checked against WCAG, such as Carbón on Niebla (14.1:1), Rojo Nudo on Niebla (6.8:1) and Humo on Rojo Nudo (7.3:1).
-- **Design files:** brand guide, style guide, components, wireframes and prototype, all in Figma.
+🎨 **[Open the Figma file](https://www.figma.com/design/Y8cxcn9bG3HfjOTWYRuN4T/Nudo---TFC?node-id=80-1729)**: research and ideation, brand guide, style guide, low and high fidelity wireframes and the booking prototype.
 
 ### 🛠️ How it will be built
 
@@ -63,8 +61,8 @@ The code, the schedule and the tracking documents live in **[Nudo](https://githu
 | 1 · [Need analysis & proposal](https://github.com/PI-InesFuentes/2do-Fase1-Necesidad-y-propuesta-proyecto) | | ✅ Done |
 | 2 · [Design & feasibility](https://github.com/PI-InesFuentes/2do-Fase2-Diseno-y-viabilidad-proyecto) | | ✅ Done |
 | 3 · [Execution planning](https://github.com/PI-InesFuentes/2do-Fase3-Planificacion-de-la-ejecucion) | Delivered 15/11/2026 | ✅ Done |
-| 4 · Initial tracking & prototyping | 14/11 – 28/11/2026 | 🚧 In progress: repository and board, sketches, visual identity, booking prototype and tracking plan done |
-| 5 · Interface & client | 30/11 – 26/12/2026 | ⬜ Data model, API design and every screen in React |
+| 4 · Initial tracking & prototyping | Delivered 29/11/2026 | ✅ Done: repository and board, sketches, visual identity, booking prototype and tracking plan |
+| 5 · Interface & client | 30/11 – 26/12/2026 | 🚧 In progress: data model, API design and every screen in React |
 | 6 · Server & integration | 28/12/2026 – 23/01/2027 | ⬜ Auth, workshops, stock, bookings and tests |
 | 7 · Deployment, testing & reports | 25/01 – 06/02/2027 | ⬜ Cloud Run release, requirement checks, user tests and manuals |
 | 8 · Tracking close-out & defence | 08/02 – 11/02/2027 | ⬜ Final report and presentation |
