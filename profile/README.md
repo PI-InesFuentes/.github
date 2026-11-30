@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/PI-InesFuentes/Nudo"><img src="./nudo-banner-v2.svg" alt="Nudo: workshop bookings tied to their materials" width="100%"></a>
+  <a href="https://github.com/PI-InesFuentes/Nudo"><img src="./nudo-banner-v3.svg" alt="Nudo: workshop bookings tied to their materials" width="100%"></a>
 </p>
 
 <p align="center">
