@@ -1,21 +1,23 @@
 <p align="center">
-  <img src="./nudo-banner.svg" alt="Nudo: workshop bookings tied to their materials" width="100%">
+  <a href="https://github.com/PI-InesFuentes/Nudo"><img src="./nudo-banner-v2.svg" alt="Nudo: workshop bookings tied to their materials" width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-planning-A21313?style=flat-square" alt="Status: planning">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/Laravel_13-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel 13">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud Run">
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+  <img src="https://img.shields.io/badge/status-phase_4_of_8_·_prototyping-A21313?style=flat-square" alt="Status: phase 4 of 8, prototyping">
+  <img src="https://img.shields.io/badge/React-6B0F14?style=flat-square&logo=react&logoColor=F5F5F5" alt="React">
+  <img src="https://img.shields.io/badge/Vite-6B0F14?style=flat-square&logo=vite&logoColor=F5F5F5" alt="Vite">
+  <img src="https://img.shields.io/badge/Node.js-6B0F14?style=flat-square&logo=nodedotjs&logoColor=F5F5F5" alt="Node.js">
+  <img src="https://img.shields.io/badge/PostgreSQL-6B0F14?style=flat-square&logo=postgresql&logoColor=F5F5F5" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Cloud_Run-6B0F14?style=flat-square&logo=googlecloud&logoColor=F5F5F5" alt="Google Cloud Run">
+  <img src="https://img.shields.io/badge/Supabase-6B0F14?style=flat-square&logo=supabase&logoColor=F5F5F5" alt="Supabase">
+  <img src="https://img.shields.io/badge/Figma-6B0F14?style=flat-square&logo=figma&logoColor=F5F5F5" alt="Figma">
 </p>
 
 ### 🧵 What is Nudo?
 
-**Nudo** is my Intermodular Project for the Web Application Development program (DAW): a web app for **small craft workshops**, such as ceramics studios, painting academies, candle makers or knitting shops.
+**Nudo** (Spanish for *knot*) is my Intermodular Project for the Web Application Development program (DAW): a web app for **small craft workshops**, such as ceramics studios, painting academies, candle makers or knitting shops.
 
-In these businesses, seats and materials are tracked separately and by hand, through Instagram DMs, WhatsApp, notebooks and spreadsheets. That leads to double bookings, wasted or missing material, and cancellations that never free anything up. Nudo connects both:
+In these businesses, seats and materials are tracked separately and by hand, through Instagram DMs, WhatsApp, notebooks and spreadsheets. That leads to double bookings, wasted or missing material, and cancellations that never free anything up. Nudo ties both together:
 
 - **Booking a seat reserves its material**, and cancelling returns it to stock.
 - **No seat or no material means no booking**, even when two people try to take the last one at the same time.
@@ -23,36 +25,55 @@ In these businesses, seats and materials are tracked separately and by hand, thr
 - **Instructors know in advance** who is coming and what each person chose.
 - **Owners get one shared stock** across all workshops, with low-stock alerts and a full history.
 
-It is planned as a **B2B SaaS**: each studio signs up as its own business, with its data kept separate from the others.
+It is planned as a **B2B SaaS**: each studio signs up as its own business, with its data kept separate from the others, and three profiles (student, instructor and owner) with different permissions.
+
+### 🎨 Visual identity
+
+**Greys with a red thread.** A calm grey base lets the studios' own work stand out, and one red, *Rojo Nudo*, runs through the interface like a thread. The logotype is drawn as a single line that loops into a knot, and the graphic resources come from the crafts themselves: a loose thread that crosses the layout, cross-stitch for icons, sewn labels and lace.
+
+<p align="center">
+  <img src="./nudo-palette.svg" alt="Nudo palette: Humo #F5F5F5, Niebla #EDEDED, Plata #C9C9C9, Pizarra #5E5E5E, Carbón #1F1F1F, Rojo vivo #D42A24, Rojo Nudo #A21313, Granate #6B0F14 and Granate noche #3D0A0C" width="100%">
+</p>
+
+- **Typography:** **MuseoModerno** for titles, text and interface, and **Tropical Morline Alt** only for one or two accent words.
+- **Accessibility:** text pairs checked against WCAG, such as Carbón on Niebla (14.1:1), Rojo Nudo on Niebla (6.8:1) and Humo on Rojo Nudo (7.3:1).
+- **Design files:** brand guide, style guide, components, wireframes and prototype, all in Figma.
 
 ### 🛠️ How it will be built
 
 | Layer | Choice | Why |
 |---|---|---|
 | Frontend | React · Vite · React Router | The booking screen updates live as materials are picked |
-| Backend | Laravel 13 · Sanctum | Auth, roles, validation and DB transactions with row locking, built in |
-| Database | PostgreSQL | Strongly related data that needs integrity and transactions |
+| Backend | Node.js | JavaScript on both client and server: less to learn and maintain as a one-person team. The framework and libraries are chosen in task T03 after a small transaction test, with Express as the fallback |
+| Database | PostgreSQL | Strongly related data that needs integrity and transactions with row locking |
 | API | REST · JSON over HTTPS | Clear separation between client and server |
 | Deploy | Google Cloud Run + Supabase (EU) | Free tiers that cover the demo with three sample studios |
-| Testing env | Ubuntu Server + Tailscale | Private HTTPS access from my own devices |
+| Testing env | Ubuntu Server + Tailscale | Private HTTPS access from my own devices, including my phone |
+| Workflow | GitHub Issues + Projects · Conventional Commits | Every task is an issue with its phase, dates and hours |
+
+> [!NOTE]
+> The server moved from Laravel to Node.js during Phase 3 (change CAM-01 in the [change log](https://github.com/PI-InesFuentes/Nudo/blob/main/docs/seguimiento/cambios.md)).
 
 ### 🗺️ Roadmap
 
-| Phase | Status |
-|---|---|
-| 1 · [Need analysis & proposal](https://github.com/PI-InesFuentes/2do-Fase1-Necesidad-y-propuesta-proyecto) | ✅ Done |
-| 2 · [Design & feasibility](https://github.com/PI-InesFuentes/2do-Fase2-Diseno-y-viabilidad-proyecto) | ✅ Done |
-| 3 · [Execution planning](https://github.com/PI-InesFuentes/2do-Fase3-Planificacion-de-la-ejecucion) | 🚧 In progress |
-| 4 · Backend & persistence | ⬜ |
-| 5 · Frontend | ⬜ |
-| 6 · Integration & testing | ⬜ |
-| 7 · Deployment, docs & defence | ⬜ |
+The code, the schedule and the tracking documents live in **[Nudo](https://github.com/PI-InesFuentes/Nudo)**. The plan has 47 tasks and 154 hours, tracked on the [project board](https://github.com/orgs/PI-InesFuentes/projects/1).
+
+| Phase | Dates | Status |
+|---|---|---|
+| 1 · [Need analysis & proposal](https://github.com/PI-InesFuentes/2do-Fase1-Necesidad-y-propuesta-proyecto) | | ✅ Done |
+| 2 · [Design & feasibility](https://github.com/PI-InesFuentes/2do-Fase2-Diseno-y-viabilidad-proyecto) | | ✅ Done |
+| 3 · [Execution planning](https://github.com/PI-InesFuentes/2do-Fase3-Planificacion-de-la-ejecucion) | Delivered 15/11/2026 | ✅ Done |
+| 4 · Initial tracking & prototyping | 14/11 – 28/11/2026 | 🚧 In progress: repository and board, sketches, visual identity, booking prototype and tracking plan done |
+| 5 · Interface & client | 30/11 – 26/12/2026 | ⬜ Data model, API design and every screen in React |
+| 6 · Server & integration | 28/12/2026 – 23/01/2027 | ⬜ Auth, workshops, stock, bookings and tests |
+| 7 · Deployment, testing & reports | 25/01 – 06/02/2027 | ⬜ Cloud Run release, requirement checks, user tests and manuals |
+| 8 · Tracking close-out & defence | 08/02 – 11/02/2027 | ⬜ Final report and presentation |
 
 <details>
 <summary><b>📚 First year (2025/2026): where it started</b></summary>
 <br>
 
-In first year I built a generic **resource booking system** across several course modules, all collected in **[1ro-Proyecto-Centralizado](https://github.com/PI-InesFuentes/1ro-Proyecto-Centralizado)**.
+In first year I built a generic **resource booking system** across several course modules, all collected in **[1ro-Entregas-Centralizadas-primero](https://github.com/PI-InesFuentes/1ro-Entregas-Centralizadas-primero)**.
 
 | Layer | Deliverable | Stack |
 |---|---|---|
